@@ -1,0 +1,3 @@
+http://example.com
+http://httpbin.org/get
+https://api.github.com

@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "local_agent"
+version = "0.1.0"
+description = "Local Agent for network monitoring and controlled tunneling"
+authors = ["Милорд <milord@example.com>"]
+packages = [{ include = "agent_core" }]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+typer = "^0.7.0"
+pyyaml = "^6.0"
+
+[tool.poetry.scripts]
+local-agent = "agent_core.__main__:main"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+

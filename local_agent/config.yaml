@@ -1,0 +1,32 @@
+environments:
+  local:
+    detect:
+      hostname: "uss-D"
+      ip_startswith: "192.168.0."
+      os: "Linux"
+    host: "127.0.0.1"
+    port: 9000
+    auth_key: "local_key"
+    bash_scripts:
+      - "/mnt/sda1/Bots/start_local.sh"
+
+  remote:
+    detect:
+      hostname: "server-01"
+      ip_startswith: "10.0.0."
+      os: "Linux"
+    host: "192.168.1.100"
+    port: 9000
+    auth_key: "remote_key"
+    bash_scripts:
+      - "/mnt/sda1/Bots/start_remote.sh"
+
+  mobile:
+    detect:
+      os: "Android"
+    host: "10.0.0.5"
+    port: 8080
+    auth_key: "mobile_key"
+    bash_scripts:
+      - "/mnt/sda1/Bots/start_mobile.sh"
+
